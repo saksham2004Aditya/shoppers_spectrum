@@ -1,0 +1,3 @@
+﻿models/*.pkl
+models/customer_product_matrix.pkl
+models/product_similarity.pkl
