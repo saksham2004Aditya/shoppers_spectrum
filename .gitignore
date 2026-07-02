@@ -1,3 +1,14 @@
-﻿models/*.pkl
-models/customer_product_matrix.pkl
-models/product_similarity.pkl
+﻿
+# Virtual environments
+.venv/
+.venv-1/
+
+# Python caches
+__pycache__/
+*.pyc
+
+# Large data and model artifacts
+models/*.pkl
+data/online_retail.csv
+data/cleaned_dataset.csv
+plots/
